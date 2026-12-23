@@ -28,17 +28,6 @@ firmware/smart_cone/
 └── secrets.h          # Generated from .env — NEVER commit
 ```
 
-## Issue Tracking
-
-Uses `bd` (beads). See `AGENTS.md` for full workflow.
-
-```bash
-bd ready          # Find available work
-bd show <id>      # View issue details
-bd update <id> --claim  # Claim work
-bd close <id>     # Complete work
-```
-
 ## Credentials
 
 - `.env` contains MQTT and Ntfy credentials — gitignored
@@ -51,7 +40,7 @@ bd close <id>     # Complete work
 - FQBN: `esp32:esp32:esp32`
 - Port: `/dev/ttyUSB0` at 115200 baud
 - Sensor: MPU6050 (GY-521) on I2C (GPIO 21/22)
-- Buzzer: Active 5V on GPIO 19
+- Buzzer: Active 5V on GPIO 13
 - LED: KY-016 RGB on GPIO 16 (R) / 17 (G)
 
 ## Libraries
